@@ -61,7 +61,7 @@ You can also make a plugin with multiple files, and here's how:
 
 ```json
 {
-   "rootFile": "index.js" // The root file of the plugin,
+   "rootFile": "index.js", // The root file of the plugin
    "type": "javascript"
 }
 ```
