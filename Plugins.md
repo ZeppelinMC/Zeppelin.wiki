@@ -63,7 +63,8 @@ You can also make a plugin with multiple files, and here's how:
 {
    "rootFile": "index.js" // The root file of the plugin,
    "type": "javascript"
-}```
+}
+```
 
 2. In your plugin files, you can use the `require` function.
 For example, `const commands = require("commands.js")`
