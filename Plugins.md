@@ -6,6 +6,8 @@ Making plugins is very simple and you have 2 options:
 The javascript plugin api supports most of ES6
 
 **Global Variables**
+
+
 `server.close` (function) - closes the server
 
 
