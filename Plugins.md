@@ -53,3 +53,22 @@ Plugin({
   },
 });
 ```
+
+**Multi file plugins**
+You can also make a plugin with multiple files, and here's how:
+
+1. Make a `plugin.json` file that contains the following text:
+
+```json
+{
+   "rootFile": "index.js" // The root file of the plugin,
+   "type": "javascript"
+}```
+
+2. In your plugin files, you can use the `require` function.
+For example, `const commands = require("commands.js")`
+
+3. To export stuff, you can use the `exports` variable.
+For example, `exports = {
+   commands: []
+}`
