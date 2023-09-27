@@ -8,7 +8,7 @@ The javascript plugin api supports most of ES6
 **Global Variables**
 
 
-`server.close` (function) - closes the server
+`server.close` (function<code?: number>) - closes the server
 
 
 `server.logger.info` (function<format: string, ...any>) - print something to the console with this format `[<DATE> INFO]:`
@@ -22,7 +22,7 @@ The javascript plugin api supports most of ES6
 `server.logger.print` (function<format: string, ...any>) - print something to the console
 
 
-`server.commands.register` (function<Command>) - register (override) a command
+`server.commands.register` (function<cmd: Command>) - register (override) a command
 
 `server.commands.delete` (function<name: string>) - delete a command
 
