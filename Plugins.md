@@ -4,20 +4,32 @@ Making plugins is very simple and you have 2 options:
 
 ### JavaScript
 The javascript plugin api supports most of ES6
+
 **Global Variables**
-`server`
-- `close` (function) - closes the server
-- `logger` (object)
--- `info` (function<format: string, ...any>) - print something to the console with this format `[<DATE> INFO]:`
--- `debug` (function<format: string, ...any>) - print something to the console with this format `[<DATE> DEBUG]:`. If the server isn't running with the -debug argument, the text will not be shown
--- `error` (function<format: string, ...any>) - print something to the console with this format `[<DATE> ERROR]:`
--- `warn` (function<format: string, ...any>) - print something to the console with this format `[<DATE> WARN]:`
--- `print` (function<format: string, ...any>) - print something to the console
-- `commands` (object)
--- `register` (function<Command>) - register (override) a command
--- `delete` (function<name: string>) - delete a command
--- `get` (function<name: string>:Command) - get a command with the specified name
--- `getAll` (function:Command[]) - get all commands
+`server.close` (function) - closes the server
+
+
+`server.logger.info` (function<format: string, ...any>) - print something to the console with this format `[<DATE> INFO]:`
+
+`server.logger.debug` (function<format: string, ...any>) - print something to the console with this format `[<DATE> DEBUG]:`. If the server isn't running with the -debug argument, the text will not be shown
+
+`server.logger.error` (function<format: string, ...any>) - print something to the console with this format `[<DATE> ERROR]:`
+
+`server.logger.warn` (function<format: string, ...any>) - print something to the console with this format `[<DATE> WARN]:`
+
+`server.logger.print` (function<format: string, ...any>) - print something to the console
+
+
+`server.commands.register` (function<Command>) - register (override) a command
+
+`server.commands.delete` (function<name: string>) - delete a command
+
+`server.commands.get` (function<name: string>:Command) - get a command with the specified name
+
+`server.commands.getAll` (function:Command[]) - get all commands
+
+
+
 `Plugin` (function<PluginData>) - register the plugin
 
 **Plugin Example**:
