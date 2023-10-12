@@ -1,4 +1,5 @@
 Dynamite has a built in permission system
+
 The console and operators automatically have all the permissions
 
 **Permission list:**
